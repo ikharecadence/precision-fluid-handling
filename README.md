@@ -47,6 +47,6 @@ Custom logical layout mapped onto a blank `4×4` membrane keypad for rapid batch
 ---
 
 ## Repository Contents
-- `Precision-Fluid-Handling.md`: Complete ESP8266 C++ firmware with ISR flow counting, keypad state machine, and LCD feedback routines.
-- `Fluid-Handling-Code`: The code utilised for NodeMCU with the Arduino IDE interface.
-- `Precision-Fluid-Handling-Station-Report.pdf`: Technical documentation covering system architecture, power distribution, safety analysis, and BOM.
+- `precision-fluid-handling-station-layout.md`: Complete ESP8266 C++ firmware with ISR flow counting, keypad state machine, and LCD feedback routines.
+- `fluid-handling-code`: The code utilised for NodeMCU with the Arduino IDE interface.
+- `precision-pluid-handling-station-report.pdf`: Technical documentation covering system architecture, power distribution, safety analysis, and BOM.
