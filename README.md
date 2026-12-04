@@ -30,14 +30,12 @@ To interface a `4×4` matrix keypad, `I2C` display, interrupt-driven flow sensor
 ## HMI & Keypad Control Mapping
 Custom logical layout mapped onto a blank `4×4` membrane keypad for rapid batch dispensing:
 
-```text
 ┌─────────┬─────────┬─────────┬───────────────┐
 │    1    │    2    │    3    │  A (250 mL)   │
 │    4    │    5    │    6    │  B (500 mL)   │
 │    7    │    8    │    9    │  C (1000 mL)  │
 │ * (CLR) │    0    │ # (GO)  │   D (RESET)   │
 └─────────┴─────────┴─────────┴───────────────┘
-```
 
 ---
 
@@ -50,5 +48,5 @@ Custom logical layout mapped onto a blank `4×4` membrane keypad for rapid batch
 
 ## Repository Contents
 - `Precision Fluid Handling.md`: Complete ESP8266 C++ firmware with ISR flow counting, keypad state machine, and LCD feedback routines.
-- `Code Fluid Handling.md`: The code utilised for NodeMCU with the Arduino IDE interface. 
+- `Code Fluid Handling`: The code utilised for NodeMCU with the Arduino IDE interface.
 - `Precision-Fluid-Handling-Station-Report.pdf`: Technical documentation covering system architecture, power distribution, safety analysis, and BOM.
