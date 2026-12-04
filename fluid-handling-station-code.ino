@@ -1,6 +1,3 @@
-## 💻 Technical Code: With Correct Pin Map and Blank Button Labels:
-
-```cpp
 // ============================================================
 //   PRECISION FLUID FILLING SYSTEM
 //   NodeMCU ESP8266 | Blank 4x4 Keypad | YF-S201 | Relay | I2C LCD
@@ -13,6 +10,86 @@
 // ============================================================
 // PIN DEFINITIONS
 // ============================================================
+
+---
+// SYSTEM RELAY FUNCTION
+#define RELAY D5
+
+void setup() {
+  pinMode(RELAY, OUTPUT);
+
+  // Ensure OFF at boot
+  digitalWrite(RELAY, HIGH);
+
+  delay(2000); // settle time
+
+  // ON
+  digitalWrite(RELAY, LOW);
+  delay(5000);
+
+  // OFF forever
+  digitalWrite(RELAY, HIGH);
+}
+
+void loop() {
+  // nothing forever ♾️
+}
+
+////
+
+#include <Keypad.h>
+
+#define RELAY D5
+
+// Keypad setup
+const byte ROWS = 4;
+const byte COLS = 4;
+
+char keys[ROWS][COLS] = {
+  {'1','2','3','A'},
+  {'4','5','6','B'},
+  {'7','8','9','C'},
+  {'*','0','#','D'}
+};
+
+// Row pins
+byte rowPins[ROWS] = {D0, D7, D3, D4};
+
+// Column pins
+byte colPins[COLS] = {D8, 3, 1, A0}; // RX=3, TX=1
+
+Keypad keypad = Keypad(makeKeymap(keys), rowPins, colPins, ROWS, COLS);
+
+bool triggered = false;
+
+void setup() {
+  pinMode(RELAY, OUTPUT);
+
+  // Relay OFF initially
+  digitalWrite(RELAY, HIGH);
+}
+
+void loop() {
+
+  if (!triggered) {
+    char key = keypad.getKey();
+
+    if (key) {
+      triggered = true;
+
+      // Turn pump ON
+      digitalWrite(RELAY, LOW);
+      delay(3000);
+
+      // Turn pump OFF forever
+      digitalWrite(RELAY, HIGH);
+    }
+  }
+
+  // Do nothing forever after trigger
+}
+---
+
 #define RELAY_PIN   D5    // Relay IN  → LOW = pump ON
 #define FLOW_PIN    D6    // YF-S201 signal wire
 
@@ -272,4 +349,4 @@ void showDoneScreen(int mlDispensed) {
   Serial.print(mlDispensed);
   Serial.println(" ml");
 }
-```
+END of CODE
