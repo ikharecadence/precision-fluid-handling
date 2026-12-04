@@ -10,6 +10,29 @@ A compact, low-cost **closed-loop automated fluid dispensing station** designed 
 
 ---
 
+## Technical Report Index (`precision-fluid-handling-station-report.pdf`)
+
+| Sr. No. | Section Contents |
+| :---: | :--- |
+| **1** | Abstract |
+| **2** | Problem Statement |
+| **3** | Introduction |
+| **4** | System Overview |
+| **5** | Design Considerations |
+| **6** | Design Calculations |
+| **7** | Component Selection & Justification |
+| **8** | Overall Justification (Summary) |
+| **9** | Circuit Working Explanation |
+| **10** | Working Principle |
+| **11** | System Operation |
+| **12** | Safety Considerations |
+| **13** | Simulation & Expected Results |
+| **14** | Conclusion |
+| **15** | Acknowledgements |
+| **16** | Reference |
+| **17** | Annexure |
+
+---
 ## Hardware Pinout & Conflict-Free GPIO Mapping
 To interface a `4×4` matrix keypad, `I2C` display, interrupt-driven flow sensor, and active-low relay simultaneously on the **NodeMCU ESP8266** without triggering boot-mode conflicts (`GPIO0`, `GPIO2`, `GPIO15`), the following pin architecture was established:
 
