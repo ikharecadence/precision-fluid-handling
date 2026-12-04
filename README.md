@@ -26,7 +26,7 @@ To interface a `4×4` matrix keypad, `I2C` display, interrupt-driven flow sensor
 - **3.3V Logic Domain:** Common ground (`GND`) shared across all subsystems with optocoupler isolation protecting the ESP8266 from pump motor back-EMF.
 
 ---
-
+```text
 ## HMI & Keypad Control Mapping
 Custom logical layout mapped onto a blank `4×4` membrane keypad for rapid batch dispensing:
 
@@ -36,7 +36,7 @@ Custom logical layout mapped onto a blank `4×4` membrane keypad for rapid batch
 │    7    │    8    │    9    │  C (1000 mL)  │
 │ * (CLR) │    0    │ # (GO)  │   D (RESET)   │
 └─────────┴─────────┴─────────┴───────────────┘
-
+```
 ---
 
 ## Key Engineering Takeaways
