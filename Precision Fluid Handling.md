@@ -81,7 +81,7 @@ Not to press any buttons while plugging in USB.
 | Keypad COL3 | Pin 7 | **D10/TX** | GPIO1 |
 | Keypad COL4 | Pin 8 | **A0** | ADC0 |
 
-> 🧒 A0 is normally used for reading voltages (analog). 
+A0 is normally used for reading voltages (analog). 
 But for a keypad column, we only need to know HIGH or LOW, and A0 can do that as a digital input too. 
 It works perfectly fine here.
 
